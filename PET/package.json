@@ -1,0 +1,16 @@
+{
+  "name": "pet-motion-lab",
+  "version": "0.6.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs && node bundle.cjs",
+    "test": "npm run test:legacy && node tests/rig.cjs && node tests/layers.cjs && node pipeline/evaluate.cjs && node tests/wear.cjs && node tests/motion.cjs",
+    "test:legacy": "node tests/math.cjs && node tests/check.cjs && node tests/face.cjs && node tests/offline.cjs && node tests/masks.cjs && node tests/angle.cjs && node tests/body.cjs && node tests/bridge.cjs",
+    "research": "node pipeline/sam.cjs && node pipeline/masks.cjs && node pipeline/cv.cjs && node pipeline/compile.cjs --mask && node pipeline/inpaint.cjs remove holdout production && npm run build && node pipeline/evaluate.cjs"
+  },
+  "devDependencies": {
+    "pngjs": "7.0.0",
+    "playwright": "1.62.1",
+    "sharp": "0.35.5"
+  }
+}

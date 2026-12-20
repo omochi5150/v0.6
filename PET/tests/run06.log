@@ -1,0 +1,101 @@
+
+> pet-motion-lab@0.6.0 test
+> npm run test:legacy && node tests/rig.cjs && node tests/layers.cjs && node pipeline/evaluate.cjs && node tests/wear.cjs && node tests/motion.cjs
+
+
+> pet-motion-lab@0.6.0 test:legacy
+> node tests/math.cjs && node tests/check.cjs && node tests/face.cjs && node tests/offline.cjs && node tests/masks.cjs && node tests/angle.cjs && node tests/body.cjs && node tests/bridge.cjs
+
+PASS spring tick, damping, convergence, cloth weights, triangle signs, pivot, 240 samples x 30/60/120 fps; max tip px 5.784990374547891
+PASS 288 triangles, 175 weights
+1024 × 1536 px　 /　 支点 (502, 124)　 /　本人右は画面左
+53 fps
+{ id: 'neg', max: 108, n: 2866, sum: 37300, holes: 0, drift: 0 }
+{ id: 'zero', max: 1, n: 323, sum: 323, holes: 0, drift: 0 }
+{ id: 'pos', max: 97, n: 2858, sum: 34078, holes: 0, drift: 0 }
+ []
+WebGL:  []
+Closed gaze / independent R / L changed channels [ 0, 0, 0 ]
+spring 0.000 rad
+expected error 起動エラー ・ Unexpected token 'i', "invalid" is not valid JSON
+expected error 起動エラー ・ 画像読込失敗 parts/hair.png
+index.html 47 fps WebGL, JS heap bytes 27600000
+../PET-Preview.html 61 fps WebGL, JS heap bytes 29400000
+{ eyes: 1818, mouth: 55, closedError: 0, leaks: 0, inverted: 0 }
+61 angles, head doubled area and 720-tick replay { min: 90, max: 676.6821709055291, error: 0 }
+automatic 11.1° 61 fps
+10s body max joint error / min area2 / wrist movement 2.2737367544323206e-13 34.368987958132486 4.324247145016417
+full body 60 fps 
+secondary { moved: 147403, shoe: 0 }
+PASS demo, parameters, cue timing, wink, local WAV RMS, pause/resume, stop, corrupt audio, dispose
+{
+  parts: 10,
+  triangles: 8062,
+  minAreaRatio: 0.8608309668456502,
+  attachmentError: 0,
+  unrelatedDisplacement: 0,
+  maxStep120: 0.2002356582458098,
+  peak: 7.378015713856234
+}
+layers {
+  '0': { count: 619, max: 1, sum: 619, clear: 0 },
+  '1': { count: 37589, max: 158, sum: 657783, clear: 0 },
+  '-1': { count: 37885, max: 157, sum: 662133, clear: 0 }
+}
+{
+  mae: {
+    telea: 8.220063025210084,
+    ns: 7.812324929971989,
+    lama: 6.692752100840337
+  },
+  sam: {
+    sideR: {
+      samPixels: 4090,
+      rigPixels: 4904,
+      intersection: 3681,
+      iou: 0.6928289102202145
+    },
+    sideL: {
+      samPixels: 3591,
+      rigPixels: 3942,
+      intersection: 3158,
+      iou: 0.7218285714285714
+    },
+    bow: {
+      samPixels: 6326,
+      rigPixels: 7741,
+      intersection: 6144,
+      iou: 0.775463839454752
+    },
+    crystal: {
+      samPixels: 923,
+      rigPixels: 1032,
+      intersection: 915,
+      iou: 0.8798076923076923
+    },
+    backR: {
+      samPixels: 3749,
+      rigPixels: 4782,
+      intersection: 2421,
+      iou: 0.3962356792144026
+    },
+    pony: {
+      samPixels: 2070,
+      rigPixels: 3044,
+      intersection: 2015,
+      iou: 0.6502097450790577
+    },
+    fringe: {
+      samPixels: 4682,
+      rigPixels: 1984,
+      intersection: 1956,
+      iou: 0.4152866242038217
+    }
+  },
+  pixels: 1904
+}
+[ 161, '50 fps', 23100000 ]
+PASS wardrobe
+sequence { holes: 0, maxMeanChange: 3.27025, maxFrame: 1, frames: 120 }
+GIF 400 400 120
+duration ms 6000

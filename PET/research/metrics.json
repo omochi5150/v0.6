@@ -1,0 +1,52 @@
+{
+  "mae": {
+    "telea": 8.220063025210084,
+    "ns": 7.812324929971989,
+    "lama": 6.692752100840337
+  },
+  "sam": {
+    "sideR": {
+      "samPixels": 4090,
+      "rigPixels": 4904,
+      "intersection": 3681,
+      "iou": 0.6928289102202145
+    },
+    "sideL": {
+      "samPixels": 3591,
+      "rigPixels": 3942,
+      "intersection": 3158,
+      "iou": 0.7218285714285714
+    },
+    "bow": {
+      "samPixels": 6326,
+      "rigPixels": 7741,
+      "intersection": 6144,
+      "iou": 0.775463839454752
+    },
+    "crystal": {
+      "samPixels": 923,
+      "rigPixels": 1032,
+      "intersection": 915,
+      "iou": 0.8798076923076923
+    },
+    "backR": {
+      "samPixels": 3749,
+      "rigPixels": 4782,
+      "intersection": 2421,
+      "iou": 0.3962356792144026
+    },
+    "pony": {
+      "samPixels": 2070,
+      "rigPixels": 3044,
+      "intersection": 2015,
+      "iou": 0.6502097450790577
+    },
+    "fringe": {
+      "samPixels": 4682,
+      "rigPixels": 1984,
+      "intersection": 1956,
+      "iou": 0.4152866242038217
+    }
+  },
+  "pixels": 1904
+}

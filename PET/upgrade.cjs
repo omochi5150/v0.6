@@ -1,0 +1,13 @@
+const fs=require('fs'),read=f=>fs.readFileSync(f,'utf8').replace(/^\uFEFF/,''),write=(f,s)=>fs.writeFileSync(f,s);
+function edit(f,...pairs){let s=read(f);for(let [a,b] of pairs){if(!s.includes(a))throw Error(a);s=s.replace(a,b)}write(f,s)}
+edit('package.json',['0.5.0','0.6.0']);
+edit('index.html',['MOTION STUDIO　0.5','MOTION STUDIO　0.6'],['<script src="app.js">','<script src="profile.js"></script><script src="studio.js"></script><script src="app.js">'],['<label>顔の上下</label>','<div id="tuning"></div><label>顔の上下</label>']);
+edit('bundle.cjs',['let html=',"fs.writeFileSync('profile.js','const profile='+read('profile.json')+';');let html="]);
+let cat=JSON.parse(read('modules/catalog.json'));Object.assign(cat.outfit[0].physics,{support:.72,frequency:3.1,damping:.78});write('modules/catalog.json',JSON.stringify(cat,null,2));
+edit('app.js',['await wardrobe.init();','await wardrobe.init();studio.init();'],['last=now;t+=dt','last=now;dt*=studio.speed;t+=dt'],['strands.update(t,motion.yaw)','strands.update(t,studio.drive())'],['if(l===0)wardrobe.inspect();','if(l===0){wardrobe.inspect();studio.debug()}'],['clearFace();','studio.reset();clearFace();'],['stopScan();draw()});\n on($("idle")','stopScan();studio.roll=0;$("roll").value=$("pitch").value=0;draw()});\n on($("idle")']);
+let h=read('head.js').replace(/const pts=motion.vertices\(m\);let tilt=.*$/m,'const pts=studio.face(m);');write('head.js',h);
+edit('strands.js',['this.tick=this.drive=0','this.velocity=0;this.tick=this.drive=0'],['for(let [k,p]','const acceleration=delta-(this.velocity||0);this.velocity=delta;for(let [k,p]'],['.46*Math.sin(time*2.22+k*.127)+.14*Math.sin(time*3.21+.25*k)','Math.max(-.32,Math.min(.32,-acceleration*1.6))'],['delta*2.1','delta*3.2'],['let dx=d,dy','let dx=d,dy'],['if(p.id===\'crystal\'||','if(typeof studio!=="undefined")d*=studio.factor(p.id);if(p.id===\'crystal\'||']);
+edit('spring.js',['let goal=.052*Math.sin(++this.ticks/48);','this.ticks++;let goal=typeof studio==="undefined"?.052*Math.sin(this.ticks/48):studio.fringe(this.ticks);']);
+edit('mesh.js',['x+dynamics.shift(y+offset[1],P[1])','x+studio.lock(x+offset[0],y+offset[1])*dynamics.shift(y+offset[1],P[1])']);
+edit('body.js',['this.tick=0;','this.tick=0;this.lag=[0,1,2].map(()=>({x:0,v:0}));this.anchor=[0,0,0];'],['rigMath.spring(this.hem,Math.sin(s*1.38)*4.1,2,.70);','if(typeof studio!=="undefined")studio.integrate(this,s);rigMath.spring(this.hem,this.anchor[0],2,.70);'],['Math.sin(s*1.38)*3.8','this.anchor[0]'],['const waist=', 'if(typeof studio!=="undefined")[dx,dy]=this.anchor;const waist='],['return {arms,waist','return {secondary,arms,waist'],['let bound=','if(typeof studio!=="undefined")[tx,ty]=studio.skin(x,y,p,tx,ty);let bound=']);
+

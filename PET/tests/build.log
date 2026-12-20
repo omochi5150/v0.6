@@ -1,0 +1,5 @@
+
+> pet-motion-lab@0.6.0 build
+> node build.cjs && node bundle.cjs
+
+rig pony:616 backR:1408 backL:682 sideR:816 sideL:792 topBow:728 bow:1404 ribbon:1120 crystal:304 charm:192

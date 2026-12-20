@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "artSize": [
+    1024,
+    1536
+  ],
+  "source": "art/source.png",
+  "sha256": "13a33d443f5dbe4bb3c81c43ecadd9e9b67503044df61d719a4251075893eae8",
+  "sourceAlpha": false,
+  "coordinates": "top-left px, +x right, +y down, anatomical R/L",
+  "landmarks": {
+    "eyeR": [
+      470,
+      213
+    ],
+    "eyeL": [
+      548,
+      208
+    ],
+    "eyeMid": [
+      509,
+      210.5
+    ],
+    "nose": [
+      510,
+      233
+    ],
+    "mouth": [
+      513,
+      261
+    ],
+    "chin": [
+      515,
+      295
+    ]
+  },
+  "method": "scanline contour + local color matte + sampled forehead gradient, mask.json",
+  "parts": [
+    {
+      "id": "face",
+      "image": "parts/face.png",
+      "parent": null,
+      "offset": [
+        0,
+        0
+      ],
+      "z": 0
+    },
+    {
+      "id": "hair",
+      "image": "parts/hair.png",
+      "parent": "face",
+      "offset": [
+        0,
+        0
+      ],
+      "pivot": [
+        502,
+        124
+      ],
+      "z": 1
+    }
+  ],
+  "expressions": {
+    "eyes": "eyes.json",
+    "layers": [
+      "parts/eyelids.png",
+      "parts/skin.png",
+      "parts/brow.png",
+      "parts/iris.png",
+      "parts/lash.png"
+    ],
+    "mouth": "expression.js"
+  },
+  "meshes": {
+    "hair": "mesh.json",
+    "head": "head.json",
+    "body": "body.json"
+  },
+  "physics": {
+    "hz": 120,
+    "middle": [
+      2.3,
+      0.55
+    ],
+    "tip": [
+      1.8,
+      0.5
+    ],
+    "ribbon": [
+      2.8,
+      0.65
+    ],
+    "knot": [
+      1.7,
+      0.55
+    ],
+    "hem": [
+      2,
+      0.7
+    ],
+    "pendant": [
+      2.5,
+      0.65
+    ]
+  },
+  "reference": {
+    "Face_Anchor_v2": {
+      "size": [
+        1774,
+        887
+      ],
+      "sha256": "dd043d00ab1a46133aef4da03246d64f4fb8c7580b37c48dc2ecb295eebda245"
+    },
+    "Body_Anchor_v2": {
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "848e723221478b3c32383e145431beb754d822c54911d75a3ef9c76d860a141a"
+    },
+    "outfit": "art/source.png"
+  },
+  "studio": "0.4.0",
+  "layerRig": {
+    "parent": "head",
+    "base": "layers/base.png",
+    "definition": "layers/rig.json",
+    "coordinate": "source px",
+    "parts": [
+      {
+        "id": "pony",
+        "name": "結び目の奥・見えるポニー",
+        "parent": "head",
+        "pivot": [
+          502,
+          61
+        ],
+        "tip": [
+          509,
+          15
+        ],
+        "amp": 1.7,
+        "f": 1.7,
+        "z": 0.58,
+        "offset": [
+          468,
+          10
+        ],
+        "size": [
+          120,
+          68
+        ],
+        "image": "layers/pony.png",
+        "order": 0
+      },
+      {
+        "id": "backR",
+        "name": "本人右・後ろの浮き毛",
+        "parent": "head",
+        "pivot": [
+          423,
+          79
+        ],
+        "tip": [
+          388,
+          298
+        ],
+        "amp": 4.8,
+        "f": 1.43,
+        "z": 0.56,
+        "white": true,
+        "offset": [
+          344,
+          76
+        ],
+        "size": [
+          83,
+          258
+        ],
+        "image": "layers/backR.png",
+        "order": 1
+      },
+      {
+        "id": "backL",
+        "name": "本人左・後ろの浮き毛",
+        "parent": "head",
+        "pivot": [
+          625,
+          195
+        ],
+        "tip": [
+          631,
+          345
+        ],
+        "amp": 3.8,
+        "f": 1.52,
+        "z": 0.6,
+        "white": true,
+        "offset": [
+          616,
+          179
+        ],
+        "size": [
+          49,
+          171
+        ],
+        "image": "layers/backL.png",
+        "order": 2
+      },
+      {
+        "id": "sideR",
+        "name": "本人右・横髪",
+        "parent": "head",
+        "pivot": [
+          425,
+          195
+        ],
+        "tip": [
+          458,
+          361
+        ],
+        "amp": 3.95,
+        "f": 1.84,
+        "z": 0.61,
+        "offset": [
+          408,
+          178
+        ],
+        "size": [
+          58,
+          191
+        ],
+        "image": "layers/sideR.png",
+        "order": 3
+      },
+      {
+        "id": "sideL",
+        "name": "本人左・横髪",
+        "parent": "head",
+        "pivot": [
+          593,
+          193
+        ],
+        "tip": [
+          567,
+          361
+        ],
+        "amp": 4.15,
+        "f": 1.92,
+        "z": 0.59,
+        "offset": [
+          551,
+          182
+        ],
+        "size": [
+          61,
+          185
+        ],
+        "image": "layers/sideL.png",
+        "order": 4
+      },
+      {
+        "id": "topBow",
+        "name": "頭頂ブラウンリボン",
+        "parent": "head",
+        "pivot": [
+          496,
+          59
+        ],
+        "tip": [
+          545,
+          11
+        ],
+        "amp": 1.35,
+        "f": 2.6,
+        "z": 0.67,
+        "offset": [
+          413,
+          3
+        ],
+        "size": [
+          145,
+          69
+        ],
+        "image": "layers/topBow.png",
+        "order": 5
+      },
+      {
+        "id": "bow",
+        "name": "星の髪飾り",
+        "parent": "head",
+        "pivot": [
+          611,
+          87
+        ],
+        "tip": [
+          677,
+          108
+        ],
+        "amp": 1.45,
+        "f": 2.8,
+        "z": 0.68,
+        "offset": [
+          549,
+          18
+        ],
+        "size": [
+          133,
+          143
+        ],
+        "image": "layers/bow.png",
+        "order": 6
+      },
+      {
+        "id": "ribbon",
+        "name": "青と白の垂れリボン",
+        "parent": "bow",
+        "pivot": [
+          645,
+          118
+        ],
+        "tip": [
+          668,
+          246
+        ],
+        "amp": 3.1,
+        "f": 2.12,
+        "z": 0.62,
+        "offset": [
+          616,
+          105
+        ],
+        "size": [
+          97,
+          150
+        ],
+        "image": "layers/ribbon.png",
+        "order": 7
+      },
+      {
+        "id": "crystal",
+        "name": "外側ドロップと鎖",
+        "parent": "ribbon",
+        "pivot": [
+          666,
+          236
+        ],
+        "tip": [
+          671,
+          322
+        ],
+        "amp": 4.8,
+        "f": 2.32,
+        "z": 0.5,
+        "white": true,
+        "offset": [
+          652,
+          227
+        ],
+        "size": [
+          35,
+          99
+        ],
+        "image": "layers/crystal.png",
+        "order": 8
+      },
+      {
+        "id": "charm",
+        "name": "内側ドロップと鎖",
+        "parent": "bow",
+        "pivot": [
+          617,
+          159
+        ],
+        "tip": [
+          620,
+          223
+        ],
+        "amp": 2.6,
+        "f": 2.65,
+        "z": 0.53,
+        "offset": [
+          609,
+          148
+        ],
+        "size": [
+          22,
+          79
+        ],
+        "image": "layers/charm.png",
+        "order": 9
+      }
+    ]
+  }
+}
